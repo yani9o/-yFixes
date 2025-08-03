@@ -1,0 +1,7 @@
+## Interface: 11200
+## Title: |cff33ffccy|cffffffffFixes
+## Notes: Custom Fixes.
+## Author: yani9o
+## Version: 1.0
+yFixes.lua
+AddOns\pfUI.lua
