@@ -65,18 +65,3 @@ f:SetScript("OnEvent", function(self, event)
 	revert = 1
     f:UnregisterEvent("PLAYER_ENTERING_WORLD")
 end)
-
-local bcs = CreateFrame("Frame")
-bcs:RegisterEvent("ADDON_LOADED")
-bcs:SetScript("OnEvent", function(self, event, arg1)
-    if arg1 == "BetterCharacterStats" then
-        -- Replace "Label" and "StatText" with the actual suffixes used in BCS
-        for _, suffix in ipairs({"Label", "StatText"}) do
-            local fontString = _G["BetterCharacterStatsFrame"..suffix]
-            if fontString and fontString.SetFont then
-                fontString:SetFont("Fonts\\FRIZQT__.TTF", 11)
-            end
-        end
-		bcs:UnregisterEvent("ADDON_LOADED")
-    end
-end)
