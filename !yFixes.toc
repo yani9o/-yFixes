@@ -1,5 +1,5 @@
 ## Interface: 11200
-## Title: |cff33ffccy|cffffffffFixes
+## Title: |c194b7dccy|cffffffffFixes
 ## Notes: Custom Fixes.
 ## Author: yani9o
 ## Version: 1.0
